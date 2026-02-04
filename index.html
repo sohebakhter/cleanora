@@ -1,325 +1,451 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cleanora - Professional Cleaning Services</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Ionicons -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cleanora - Professional Cleaning Services</title>
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap"
-    rel="stylesheet">
-  <!-- Ionicons -->
-  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-  <!-- CSS -->
-  <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-  <!-- Setup Navigation -->
-  <nav class="navbar">
-    <div class="container nav-container">
-      <a href="#" class="logo">Cleanora</a>
-      <div class="nav-links">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Project</a>
-        <a href="#blog">Blog</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <div class="nav-actions">
-        <button class="icon-btn" aria-label="Search"><ion-icon name="search-outline"></ion-icon></button>
-        <button class="btn-primary" id="navBookBtn">Log in</button>
-      </div>
-      <div class="mobile-menu-btn">
-        <ion-icon name="menu-outline"></ion-icon>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Hero Section -->
-  <section id="home" class="hero">
-
-
-    <div class="container hero-container">
-      <div class="hero-content">
-        <h1>Professional <span class="highlight">Cleaning</span><br> You Can Trust</h1>
-        <p>Our expert cleaners are trained, background-checked, and ready to transform your space into something fresh
-          and flawless.</p>
-        <div class="hero-btns">
-          <button class="btn-primary btn-lg" id="heroBookBtn">Book Now</button>
+  <body>
+    <!-- Setup Navigation -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">Cleanora</a>
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Project</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contact</a>
         </div>
-
-        <div class="hero-stats-row">
-          <div class="stat-simple">
-            <h3>100+</h3>
-            <span>Trusted Cleaners</span>
-          </div>
-          <div class="stat-simple">
-            <h3>456+</h3>
-            <span>Affordable Clean</span>
-          </div>
+        <div class="nav-actions">
+          <button class="icon-btn" aria-label="Search">
+            <ion-icon name="search-outline"></ion-icon>
+          </button>
+          <button class="btn-primary" id="navBookBtn">Log in</button>
+        </div>
+        <div class="mobile-menu-btn">
+          <ion-icon name="menu-outline"></ion-icon>
         </div>
       </div>
+    </nav>
 
-      <div class="hero-image-composition">
-        <div class="main-img-box">
-          <img src="images/Frame 140.png" alt="Cleaners" class="hero-main">
-          <!-- Badge Overlay -->
-          <div class="stat-badge float-badge">
-            <h3>80+</h3>
-            <span>Best Cleaners</span>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <h1>
+            Professional <span class="highlight">Cleaning</span><br />
+            You Can Trust
+          </h1>
+          <p>
+            Our expert cleaners are trained, background-checked, and ready to
+            transform your space into something fresh and flawless.
+          </p>
+          <div class="hero-btns">
+            <button class="btn-primary btn-lg" id="heroBookBtn">
+              Book Now
+            </button>
+          </div>
+
+          <div class="hero-stats-row">
+            <div class="stat-simple">
+              <h3>100+</h3>
+              <span>Trusted Cleaners</span>
+            </div>
+            <div class="stat-simple">
+              <h3>456+</h3>
+              <span>Affordable Clean</span>
+            </div>
           </div>
         </div>
-        <img src="images/Frame 121.png" alt="Detail" class="hero-sub">
-        <img src="images/Group.png" alt="" class="hero-decor-icon">
+
+        <div class="hero-image-composition">
+          <div class="main-img-box">
+            <img src="images/cleaner.jpeg" alt="Cleaners" class="hero-main" />
+            <!-- Badge Overlay -->
+            <div class="stat-badge float-badge">
+              <h3>80+</h3>
+              <span>Best Cleaners</span>
+            </div>
+          </div>
+          <img src="images/detail.jpeg" alt="Detail" class="hero-sub" />
+          <img src="images/group.jpeg" alt="" class="hero-decor-icon" />
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- About Section -->
-  <section id="about" class="about">
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container about-container">
+        <div class="about-image-wrapper">
+          <img
+            src="images/cleaner-service.jpeg"
+            alt="Cleaning Service"
+            class="about-img"
+          />
+        </div>
+        <div class="about-content">
+          <span class="tag-text">About Us</span>
+          <h2>Cleaning That Shines, Service That Lasts</h2>
+          <p>
+            Experience the joy of a pristine space without lifting a finger. We
+            use eco-friendly products and high-quality techniques to bring out
+            the best in your home or office. whether you need a deep clean
+            before guests arrive, regular upkeep to keep your space fresh, or
+            done time move-out service - we're here to help.
+          </p>
 
-
-    <div class="container about-container">
-      <div class="about-image-wrapper">
-        <img src="images/Frame 80.png" alt="Cleaning Service" class="about-img">
+          <div class="about-stats-row">
+            <div class="stat-item">
+              <h4>100+</h4>
+              <p>Trusted Cleaners</p>
+            </div>
+            <div class="stat-item">
+              <h4>456+</h4>
+              <p>Affordable Clean</p>
+            </div>
+            <div class="stat-item">
+              <h4>800+</h4>
+              <p>Best Cleaners</p>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="about-content">
-        <span class="tag-text">About Us</span>
-        <h2>Cleaning That Shines, Service That Lasts</h2>
-        <p>Experience the joy of a pristine space without lifting a finger. We use eco-friendly products and
-          high-quality techniques to bring out the best in your home or office. whether you need a deep clean before
-          guests arrive, regular upkeep to keep your space fresh, or done time move-out service - we're here to help.
+    </section>
+
+    <!-- Services / Why Choose Us -->
+    <section id="services" class="services">
+      <div class="container services-container">
+        <div class="services-content">
+          <span class="tag-text">Why Choose Us</span>
+          <h2>Professional Cleaning Services You Can Trust</h2>
+          <p>
+            Enjoy a cleaner, healthier space with our expert cleaning services.
+            Whether it's last-minute check-out to fresh start clean. Our
+            reliable staff is here to help you step into a spotless world. We
+            make it easy, flexible, and affordable - so you can focus on what
+            matters most.
+          </p>
+
+          <div class="features-list">
+            <div class="feature-item">
+              <div class="f-icon-box">
+                <img src="images/icons.png" alt="Icon" />
+              </div>
+              <div class="f-text">
+                <h3>Vetted & Trusted Cleaners</h3>
+                <p>
+                  Our staff undergoes strict background checks and rigorous
+                  training sessions.
+                </p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="f-icon-box">
+                <img src="images/icons.png" alt="Icon" />
+              </div>
+              <div class="f-text">
+                <h3>Transparent & Affordable</h3>
+                <p>
+                  No hidden fees. Just honest pricing for amazing service. pay
+                  only for what you need.
+                </p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="f-icon-box">
+                <img src="images/icons.png" alt="Icon" />
+              </div>
+              <div class="f-text">
+                <h3>Eco-Friendly Cleaning Products</h3>
+                <p>
+                  We use safe and sustainable supplies for your family and pets
+                  and the planet.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="services-images">
+          <div class="service-img-wrap">
+            <img
+              src="images/service.jpeg"
+              alt="Service"
+              class="service-main-img"
+            />
+          </div>
+
+          <!-- Client Feedback using the available image for it -->
+          <div class="client-feedback-img-wrapper">
+            <div class="feedback-img-stack" style="display: flex">
+              <img
+                src="images/client2.jpeg"
+                alt="Client Feedback"
+                class="feedback-img"
+              />
+              <img
+                src="images/client1.jpeg"
+                alt="Client Feedback"
+                class="feedback-img"
+              />
+            </div>
+            <!-- -------------- -->
+            <div>
+              <h3 class="">Client Feedback</h3>
+              <span><span style="font-weight: bold; font-size: 1.2rem;">4.9/5</span> Average Rating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+      <div class="text-center mb-5 pb-5">
+        <span class="tag-text">Pricing Plan</span>
+        <h2>Cleaning Services That Fit Your Budget</h2>
+      </div>
+
+      <div class="container">
+        <div class="pricing-cards">
+          <!-- Basic -->
+          <div class="p-card">
+            <h3>FOR BASIC</h3>
+            <div class="price-tag">
+              $450 <span class="period">/service</span>
+            </div>
+            <p class="desc">
+              We believe in honest, upfront pricing with no hidden charges.
+              Choose a plan that suits your needs—whether it's a one-time deep
+              clean or a regular maintenance schedule. Our flexible packages are
+              designed to give you the best value, without compromising on
+              quality.
+            </p>
+            <div class="divider"></div>
+            <ul class="check-list">
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> 1 Bedroom
+                + 1 Bathroom
+              </li>
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> Floor
+                sweeping & mopping
+              </li>
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> Dusting of
+                surfaces
+              </li>
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> Basic
+                kitchen cleaning
+              </li>
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> Trash
+                removal
+              </li>
+            </ul>
+            <button class="btn-block btn-primary-outline book-trigger-btn">
+              Book Now
+            </button>
+          </div>
+
+          <!-- Professional -->
+          <div class="p-card active">
+            <h3>Professional Plan</h3>
+            <div class="price-tag">
+              $650 <span class="period">/service</span>
+            </div>
+            <p class="desc">
+              We believe in honest, upfront pricing with no hidden charges.
+              Choose a plan that suits your needs—whether it's a one-time deep
+              clean or a regular maintenance schedule. Our flexible packages are
+              designed to give you the best value, without compromising on
+              quality.
+            </p>
+            <div class="divider"></div>
+            <ul class="check-list">
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> 2–3
+                Bedrooms + 2 Bathrooms
+              </li>
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> Deep floor
+                cleaning (vacuum + mop)
+              </li>
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> Full
+                kitchen cleaning (sink, counter, stove)
+              </li>
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> Dusting
+                all surfaces & furniture
+              </li>
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> Bathroom
+                sanitization
+              </li>
+            </ul>
+            <button class="btn-block btn-success book-trigger-btn">
+              Book Now
+            </button>
+          </div>
+
+          <!-- Advanced -->
+          <div class="p-card">
+            <h3>Advanced Plan</h3>
+            <div class="price-tag">
+              $950 <span class="period">/service</span>
+            </div>
+            <p class="desc">
+              We believe in honest, upfront pricing with no hidden charges.
+              Choose a plan that suits your needs—whether it's a one-time deep
+              clean or a regular maintenance schedule. Our flexible packages are
+              designed to give you the best value, without compromising on
+              quality.
+            </p>
+            <div class="divider"></div>
+            <ul class="check-list">
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> Full house
+                cleaning
+              </li>
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> Deep
+                cleaning of kitchen & appliances
+              </li>
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> Full
+                bathroom sanitization
+              </li>
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> Ceiling
+                fan, window, and curtain dusting
+              </li>
+              <li>
+                <ion-icon name="checkmark-circle-outline"></ion-icon> Trash
+                removal & deodorizing
+              </li>
+            </ul>
+            <button class="btn-block btn-primary-outline book-trigger-btn">
+              Book Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video / Banner Section -->
+    <section class="banner-video">
+      <div class="video-container-full">
+        <img src="images/video.jpeg" alt="Video" class="video-cover-img" />
+        <button class="play-btn-large">
+          <ion-icon name="play"></ion-icon>
+        </button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="f-col brand-col">
+          <div class="footer-logo">
+            <a href="#" class="logo f-logo" style="color: rgb(45, 86, 219)"
+              >Cleanora</a
+            >
+          </div>
+          <p>
+            Professional cleaning services designed to meet your unique needs.
+            We make your home shine.
+          </p>
+          <div class="f-socials">
+            <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+
+            <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+
+            <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+          </div>
+        </div>
+
+        <div class="f-col">
+          <h4>Service</h4>
+          <a href="#">House Keeping</a>
+          <a href="#">Window / Office Cleaning</a>
+          <a href="#">Deep Cleaning</a>
+          <a href="#">Move In / Out</a>
+        </div>
+
+        <div class="f-col">
+          <h4>About</h4>
+          <a href="#">Our Story</a>
+          <a href="#">Team</a>
+          <a href="#">Careers</a>
+          <a href="#">Testimonials</a>
+        </div>
+
+        <div class="f-col">
+          <h4>Help</h4>
+          <a href="#">FAQs</a>
+          <a href="#">Contact Support</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Terms | Privacy | &copy; 2026 Cleanora.</p>
+      </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Book Your Cleaning</h2>
+        <p>
+          Select your preferred time on Google Calendar to finalize your
+          appointment.
         </p>
 
-        <div class="about-stats-row">
-          <div class="stat-item">
-            <h4>100+</h4>
-            <p>Trusted Cleaners</p>
+        <div class="booking-preview">
+          <div class="calendar-icon">
+            <ion-icon name="calendar"></ion-icon>
           </div>
-          <div class="stat-item">
-            <h4>456+</h4>
-            <p>Affordable Clean</p>
-          </div>
-          <div class="stat-item">
-            <h4>800+</h4>
-            <p>Best Cleaners</p>
+          <div class="booking-info">
+            <strong>Online Booking System</strong>
+            <p>Secure your slot instantly.</p>
           </div>
         </div>
+
+        <a
+          href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZyour_ID_here"
+          target="_blank"
+          class="btn-primary btn-block"
+          id="confirmGoogleBook"
+        >
+          <ion-icon name="logo-google"></ion-icon> Proceed to Google Calendar
+        </a>
+        <p class="small-text">Opens in a new tab</p>
       </div>
     </div>
-  </section>
 
-  <!-- Services / Why Choose Us -->
-  <section id="services" class="services">
-    <div class="container services-container">
-      <div class="services-content">
-        <span class="tag-text">Why Choose Us</span>
-        <h2>Professional Cleaning Services You Can Trust</h2>
-        <p>Enjoy a cleaner, healthier space with our expert cleaning services. Whether it's last-minute check-out to
-          fresh start clean. Our reliable staff is here to help you step into a spotless world. We make it easy,
-          flexible, and affordable - so you can focus on what matters most.</p>
-
-        <div class="features-list">
-          <div class="feature-item">
-            <div class="f-icon-box"><img src="images/Frame (1).png" alt="Icon"></div>
-            <div class="f-text">
-              <h3>Vetted & Trusted Cleaners</h3>
-              <p>Our staff undergoes strict background checks and rigorous training sessions.</p>
-            </div>
-          </div>
-          <div class="feature-item">
-            <div class="f-icon-box"><img src="images/Frame (2).png" alt="Icon"></div>
-            <div class="f-text">
-              <h3>Transparent & Affordable</h3>
-              <p>No hidden fees. Just honest pricing for amazing service. pay only for what you need.</p>
-            </div>
-          </div>
-          <div class="feature-item">
-            <div class="f-icon-box"><img src="images/Frame (3).png" alt="Icon"></div>
-            <div class="f-text">
-              <h3>Eco-Friendly Cleaning Products</h3>
-              <p>We use safe and sustainable supplies for your family and pets and the planet.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="services-images">
-        <div class="service-img-wrap">
-          <img src="images/Frame 148.png" alt="Service" class="service-main-img">
-        </div>
-
-        <!-- Client Feedback using the available image for it -->
-        <div class="client-feedback-img-wrapper">
-          <img src="images/Frame 124.png" alt="Client Feedback" class="feedback-img">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Pricing Section -->
-  <section id="pricing" class="pricing">
-    <div class="text-center mb-5 pb-5">
-      <span class="tag-text">Pricing Plan</span>
-      <h2>Cleaning Services That Fit Your Budget</h2>
-    </div>
-
-    <div class="container">
-      <div class="pricing-cards">
-        <!-- Basic -->
-        <div class="p-card">
-          <h3>FOR BASIC</h3>
-          <div class="price-tag">$450 <span class="period">/service</span></div>
-          <p class="desc">We believe in honest, upfront pricing with no hidden charges. Choose a plan that suits your
-            needs—whether it's a
-            one-time deep clean or a regular maintenance schedule. Our flexible packages are designed to give you the
-            best value,
-            without compromising on quality.</p>
-          <div class="divider"></div>
-          <ul class="check-list">
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> 1 Bedroom + 1 Bathroom</li>
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> Floor sweeping & mopping</li>
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> Dusting of surfaces</li>
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> Basic kitchen cleaning</li>
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> Trash removal</li>
-          </ul>
-          <button class="btn-block btn-primary-outline book-trigger-btn">Book Now</button>
-        </div>
-
-        <!-- Professional -->
-        <div class="p-card active">
-          <h3>Professional Plan</h3>
-          <div class="price-tag">$650 <span class="period">/service</span></div>
-          <p class="desc">We believe in honest, upfront pricing with no hidden charges. Choose a plan that suits your
-            needs—whether it's a
-            one-time deep clean or a regular maintenance schedule. Our flexible packages are designed to give you the
-            best value,
-            without compromising on quality.</p>
-          <div class="divider"></div>
-          <ul class="check-list">
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> 2–3 Bedrooms + 2 Bathrooms</li>
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> Deep floor cleaning (vacuum + mop)</li>
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> Full kitchen cleaning (sink, counter, stove)</li>
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> Dusting all surfaces & furniture</li>
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> Bathroom sanitization</li>
-          </ul>
-          <button class="btn-block btn-success book-trigger-btn">Book Now</button>
-        </div>
-
-        <!-- Advanced -->
-        <div class="p-card">
-          <h3>Advanced Plan</h3>
-          <div class="price-tag">$950 <span class="period">/service</span></div>
-          <p class="desc">We believe in honest, upfront pricing with no hidden charges. Choose a plan that suits your
-            needs—whether it's a
-            one-time deep clean or a regular maintenance schedule. Our flexible packages are designed to give you the
-            best value,
-            without compromising on quality.</p>
-          <div class="divider"></div>
-          <ul class="check-list">
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> Full house cleaning</li>
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> Deep cleaning of kitchen & appliances</li>
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> Full bathroom sanitization</li>
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> Ceiling fan, window, and curtain dusting</li>
-            <li><ion-icon name="checkmark-circle-outline"></ion-icon> Trash removal & deodorizing</li>
-          </ul>
-          <button class="btn-block btn-primary-outline book-trigger-btn">Book Now</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Video / Banner Section -->
-  <section class="banner-video">
-    <div class="video-container-full">
-      <img src="images/Frame 140.png" alt="Video" class="video-cover-img">
-      <button class="play-btn-large"><ion-icon name="play"></ion-icon></button>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-content">
-      <div class="f-col brand-col">
-        <div class="footer-logo">
-          <a href="#" class="logo f-logo">Cleanora</a>
-        </div>
-        <p>Professional cleaning services designed to meet your unique needs. We make your home shine.</p>
-        <div class="f-socials">
-
-          <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
-
-
-          <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
-
-
-          <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
-
-
-
-        </div>
-      </div>
-
-      <div class="f-col">
-        <h4>Service</h4>
-        <a href="#">House Keeping</a>
-        <a href="#">Window / Office Cleaning</a>
-        <a href="#">Deep Cleaning</a>
-        <a href="#">Move In / Out</a>
-      </div>
-
-      <div class="f-col">
-        <h4>About</h4>
-        <a href="#">Our Story</a>
-        <a href="#">Team</a>
-        <a href="#">Careers</a>
-        <a href="#">Testimonials</a>
-      </div>
-
-      <div class="f-col">
-        <h4>Help</h4>
-        <a href="#">FAQs</a>
-        <a href="#">Contact Support</a>
-        <a href="#">Terms & Conditions</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>Terms | Privacy | &copy; 2026 Cleanora.</p>
-    </div>
-  </footer>
-
-  <!-- Booking Modal -->
-  <div id="bookingModal" class="modal">
-    <div class="modal-content">
-      <span class="close-modal">&times;</span>
-      <h2>Book Your Cleaning</h2>
-      <p>Select your preferred time on Google Calendar to finalize your appointment.</p>
-
-      <div class="booking-preview">
-        <div class="calendar-icon">
-          <ion-icon name="calendar"></ion-icon>
-        </div>
-        <div class="booking-info">
-          <strong>Online Booking System</strong>
-          <p>Secure your slot instantly.</p>
-        </div>
-      </div>
-
-      <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZyour_ID_here" target="_blank"
-        class="btn-primary btn-block" id="confirmGoogleBook">
-        <ion-icon name="logo-google"></ion-icon> Proceed to Google Calendar
-      </a>
-      <p class="small-text">Opens in a new tab</p>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
-</body>
-
+    <script src="script.js"></script>
+  </body>
 </html>
